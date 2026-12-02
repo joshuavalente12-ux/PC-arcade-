@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Fixed desktop width on purpose: this site is PC only. -->
+  <meta name="viewport" content="width=1280">
+  <title>PC Arcade</title>
+  <meta name="description" content="Browser games for PC — keyboard and mouse only.">
+  <script src="shared/pc-gate.js"></script>
+  <link rel="stylesheet" href="shared/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M6 28 L10 6 H22 L26 28 Z" fill="none" stroke="#f0a243" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M13 6 L16 2 L19 6" fill="none" stroke="#e2593a" stroke-width="2.5" stroke-linejoin="round"/>
+      </svg>
+      PC ARCADE
+    </div>
+    <span class="badge">PC only · Keyboard &amp; mouse</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Play in your browser.<br>Built for PC.</h1>
+      <p>No downloads, no installs. Every game here is made for a keyboard and mouse on a desktop or laptop.</p>
+    </section>
+
+    <section class="grid" aria-label="Games">
+      <a class="card" href="games/ember-arena/">
+        <svg class="card-art" viewBox="0 0 320 180" aria-hidden="true">
+          <rect width="320" height="180" fill="#14110f"/>
+          <circle cx="160" cy="90" r="70" fill="none" stroke="#2a2420" stroke-width="2"/>
+          <circle cx="160" cy="90" r="9" fill="#f0a243"/>
+          <path d="M160 90 L230 60" stroke="#f0a243" stroke-width="2" stroke-dasharray="4 5"/>
+          <circle cx="236" cy="57" r="4" fill="#ffd27a"/>
+          <circle cx="90" cy="60" r="8" fill="#e2593a"/>
+          <circle cx="70" cy="120" r="8" fill="#e2593a"/>
+          <circle cx="250" cy="130" r="13" fill="#9b3fd1"/>
+          <rect x="120" y="140" width="12" height="12" fill="#3fa7d1" transform="rotate(45 126 146)"/>
+        </svg>
+        <div class="card-body">
+          <h2>Ember Arena</h2>
+          <p>Top-down arena shooter. Survive waves of enemies with precise aim and well-timed dodge rolls.</p>
+          <div class="controls"><kbd>W A S D</kbd><kbd>Mouse aim</kbd><kbd>Click</kbd><kbd>Space</kbd></div>
+        </div>
+      </a>
+
+      <div class="card soon">
+        <div class="card-art">Coming soon</div>
+        <div class="card-body">
+          <h2>Your next game</h2>
+          <p>Add a folder under <code>games/</code> and a card here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">PC Arcade — desktop browsers only (Chrome, Edge, Firefox, Safari on Mac).</footer>
+</body>
+</html>

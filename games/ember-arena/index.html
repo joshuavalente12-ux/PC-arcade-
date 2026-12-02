@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1280">
+  <title>Ember Arena</title>
+  <script src="../../shared/pc-gate.js"></script>
+  <link rel="stylesheet" href="../../shared/site.css">
+  <style>
+    body { overflow: hidden; background: #0a0807; }
+    #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+    canvas { display: block; cursor: none; background: #14110f; box-shadow: 0 0 0 1px #2a2420; }
+    #back {
+      position: fixed; top: 12px; left: 16px; z-index: 5; font-size: 13px;
+      color: #9aa3b5; text-decoration: none;
+    }
+    #back:hover { color: #f0a243; }
+  </style>
+</head>
+<body>
+  <a id="back" href="../../">← All games</a>
+  <div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+  <script src="game.js"></script>
+</body>
+</html>
